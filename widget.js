@@ -1,7 +1,7 @@
 // AI 使用率ウィジェット（Scriptable・Medium 用）
 // 数字は https://github.com/satou-kt-team/ai-usage の usage.json（サーバーが20分ごとに更新）。
 // ログイン・トークンは使わない。取得に失敗したら前回の値を「古い」と出す。
-const URL = "https://raw.githubusercontent.com/satou-kt-team/ai-usage/main/usage.json"
+const URL = "https://raw.githubusercontent.com/satou-kt-team/ai-usage/data/usage.json"
 const fm = FileManager.local()
 const cachePath = fm.joinPath(fm.documentsDirectory(), "ai-usage-cache.json")
 
