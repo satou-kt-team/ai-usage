@@ -77,7 +77,7 @@ if (!d) {
     const n = nm.addText(sv.name); n.font = Font.semiboldSystemFont(13); n.textColor = Color.white()
     if (sv.h5_left != null) {
       nm.addSpacer(4)
-      const h = nm.addText(`5h ${sv.h5_left}%`); h.font = Font.systemFont(9); h.textColor = colorFor(sv.h5_left)
+      const h = nm.addText(`5h 残${sv.h5_left}%`); h.font = Font.systemFont(9); h.textColor = colorFor(sv.h5_left)
     }
     left.addSpacer(3)
     left.addImage(bar(sv.week_left, 110, 4)).imageSize = new Size(110, 4)
