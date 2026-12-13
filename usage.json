@@ -1,13 +1,13 @@
 {
- "updated": 1797134404,
+ "updated": 1797135604,
  "services": [
   {
    "name": "Claude Code",
-   "week_left": 18,
+   "week_left": 17,
    "week_reset": 1797231600,
-   "h5_left": 95,
+   "h5_left": 94,
    "h5_reset": 1797142200,
-   "as_of": 1797134403
+   "as_of": 1797135402
   },
   {
    "name": "Codex",
@@ -20,7 +20,7 @@
    "name": "API",
    "week_left": 26,
    "week_reset": 1798988400,
-   "spent": 74.01,
+   "spent": 74.33,
    "cap": 100.0,
    "enabled": true
   }
