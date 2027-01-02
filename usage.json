@@ -1,13 +1,13 @@
 {
- "updated": 1798848047,
+ "updated": 1798849248,
  "services": [
   {
    "name": "Claude Code",
-   "week_left": 5,
+   "week_left": 4,
    "week_reset": 1799046000,
-   "h5_left": 99,
+   "h5_left": 98,
    "h5_reset": 1798854000,
-   "as_of": 1798847816
+   "as_of": 1798849140
   },
   {
    "name": "Codex",
